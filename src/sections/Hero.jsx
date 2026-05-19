@@ -64,9 +64,9 @@ export default function Hero() {
           transition={{ delay: 0.5 }}
           className="flex items-center gap-6 text-xl text-gray-500"
         >
-          <a href="#" className="hover:text-white transition-colors"><FiGithub /></a>
-          <a href="#" className="hover:text-white transition-colors"><FiLinkedin /></a>
-          <a href="#" className="hover:text-white transition-colors"><FiTwitter /></a>
+          <a href="https://github.com/Umorenism" className="hover:text-white transition-colors"><FiGithub /></a>
+          <a href="https://www.linkedin.com/in/umoren-victor/" className="hover:text-white transition-colors"><FiLinkedin /></a>
+          <a href="https://twitter.com/Umorenism" className="hover:text-white transition-colors"><FiTwitter /></a>
         </motion.div>
 
       </div>
